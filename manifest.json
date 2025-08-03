@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "TradingView Gemini Analyzer",
+  "version": "1.0",
+  "description": "Phân tích biểu đồ TradingView bằng Google Gemini AI.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "icon.png"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "host_permissions": [
+  "https://*.tradingview.com/*",
+  "https://generativelanguage.googleapis.com/*"
+]
+}
